@@ -18,6 +18,10 @@
   ],
   packageRules: [
     {
+      matchUpdateTypes: ["lockFileMaintenance"],
+      semanticCommitType: "fix",
+    },
+    {
       matchPackageNames: ["actions/node-versions"],
       extractVersion: "^(?<version>v\\d+)",
     },
